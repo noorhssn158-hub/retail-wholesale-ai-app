@@ -1,0 +1,19 @@
+{
+  "Sidebar": {
+    "Navigation": "Hagaha",
+    "Dashboard": "Dashboardka",
+    "Inventory": "Alaabta",
+    "Sales": "Iibka",
+    "Customers": "Macaamiisha",
+    "Expenses": "Kharashka",
+    "AI_Assistant": "Caawiyaha AI"
+  },
+  "Dashboard": {
+    "Title": "Dashboardka",
+    "Total_Inventory_Items": "Tirada Guud ee Alaabta",
+    "Total_Sales": "Wadarta Iibka (KSH)",
+    "Total_Customers": "Wadarta Macaamiisha",
+    "Total_Expenses": "Wadarta Kharashka",
+    "Low_Stock_Items": "Alaabta Kaydka Yar"
+  }
+}

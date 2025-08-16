@@ -1,0 +1,19 @@
+{
+  "Sidebar": {
+    "Navigation": "Navigation",
+    "Dashboard": "Dashboard",
+    "Inventory": "Inventory",
+    "Sales": "Sales",
+    "Customers": "Customers",
+    "Expenses": "Expenses",
+    "AI_Assistant": "AI Assistant"
+  },
+  "Dashboard": {
+    "Title": "Dashboard",
+    "Total_Inventory_Items": "Total Inventory Items",
+    "Total_Sales": "Total Sales (KSH)",
+    "Total_Customers": "Total Customers",
+    "Total_Expenses": "Total Expenses",
+    "Low_Stock_Items": "Low Stock Items"
+  }
+}
